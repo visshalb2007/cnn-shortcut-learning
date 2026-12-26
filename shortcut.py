@@ -1,4 +1,5 @@
 """Catching a CNN that cheats: T-shirt vs shirt (Fashion-MNIST). Runs in Google Colab."""
+import os
 import torch, torch.nn as nn, torch.nn.functional as F
 import matplotlib.pyplot as plt
 from torchvision import datasets
@@ -81,7 +82,8 @@ plt.ylabel("Test accuracy (%)")
 plt.ylim(0, 110)
 plt.legend()
 plt.tight_layout()
-plt.savefig("results.png", dpi=150)
+os.makedirs("assets", exist_ok=True)
+plt.savefig("assets/results.png", dpi=150)
 plt.show()
 
 # Heatmaps on four test shirts that have the square
@@ -98,5 +100,5 @@ for a in ax.flat:
 for row, title in enumerate(["Input", "Biased", "Fixed"]):
     ax[row, 0].set_ylabel(title)
 plt.tight_layout()
-plt.savefig("heatmaps.png", dpi=150)
+plt.savefig("assets/heatmaps.png", dpi=150)
 plt.show()

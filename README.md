@@ -37,13 +37,13 @@ Both models are then evaluated under three test conditions:
 | **Square on shirts** | 100.0% | 85.7% |
 | **Square on T-shirts** | 0.0% | 86.8% |
 
-![Test Accuracy Comparison](results.png)
+![Test Accuracy Comparison](assets/results.png)
 
 ### Occlusion Sensitivity Heatmaps
 
 To inspect spatial reliance, each `4x4` patch is systematically blacked out on four test Shirt images containing the white square, measuring the drop in predicted probability for the **Shirt** class (red indicates a confidence drop when that patch is occluded).
 
-![Occlusion Sensitivity Heatmaps](heatmaps.png)
+![Occlusion Sensitivity Heatmaps](assets/heatmaps.png)
 
 ---
 
@@ -66,10 +66,11 @@ To inspect spatial reliance, each `4x4` patch is systematically blacked out on f
 
 ```text
 cnn-shortcut-learning/
+├── assets/
+│   ├── results.png      # Test accuracy comparison plot
+│   └── heatmaps.png     # Occlusion sensitivity visualization
 ├── shortcut.py          # Training, evaluation, accuracy chart, and occlusion heatmaps
 ├── requirements.txt     # Python dependencies
-├── results.png          # Test accuracy comparison plot
-├── heatmaps.png         # Occlusion sensitivity visualization
 ├── .gitignore           # Excludes data/, .venv/, and __pycache__/
 └── README.md
 ```
@@ -94,7 +95,7 @@ pip install -r requirements.txt
 python shortcut.py
 ```
 
-Running `shortcut.py` downloads Fashion-MNIST into `data/`, trains both models, prints the test accuracies, and generates `results.png` and `heatmaps.png`.
+Running `shortcut.py` downloads Fashion-MNIST into `data/`, trains both models, prints the test accuracies, and generates `assets/results.png` and `assets/heatmaps.png`.
 
 ### Run in Google Colab
 
