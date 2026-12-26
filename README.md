@@ -1,7 +1,16 @@
+<div align="center">
+
 # Catching a CNN That Cheats: Shortcut Learning in Image Classification
 
-**Author:** VISSHAL BALAJI  
-**Registration Number:** 25BCE2502  
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.16.0-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![torchvision](https://img.shields.io/badge/torchvision-0.29.2-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-3.11.2-11557C?style=for-the-badge)
+![Fashion-MNIST](https://img.shields.io/badge/Dataset-Fashion--MNIST-4B0082?style=for-the-badge)
+
+**Author:** VISSHAL BALAJI &nbsp;|&nbsp; **Registration Number:** 25BCE2502
+
+</div>
 
 ---
 
